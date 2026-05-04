@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Ignora cobrança GitHub",
+  "version": "1.0.0",
+  "description": "Oculta o banner de erro de cobrança da conta no GitHub.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*",
+        "https://gist.github.com/*"
+      ],
+      "css": ["hide-billing-flash.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

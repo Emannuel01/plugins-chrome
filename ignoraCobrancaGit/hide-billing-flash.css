@@ -1,0 +1,12 @@
+/* Banner específico de falha de cobrança (GitHub) */
+section.flash.flash-full.js-notice.flash-error[aria-label="Error"]:has(
+  a[href*="settings/billing/payment_information"]
+) {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
